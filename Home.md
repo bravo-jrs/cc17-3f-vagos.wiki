@@ -40,4 +40,4 @@ As a user, I should be able to view the power outage locations on a map, using l
 As a user, I should be able to ask queries for the status of the electricity.
 As a user, I should be able to contact the nearest emergency hotline within my vicinity for assistance.
 As a user, I should be able to manage my account.
-As a user, I should be able to identify the type of outage when I the alert notifies me.
+As a user, I should be able to identify the type of outage when the alert notifies me.
