@@ -25,7 +25,7 @@ Implement a survey to ask users about their satisfaction with notification timel
 Achievability (Is the objective achievable?)
 The objective of the power outage notification system is achievable. The technology required for such an app is readily available, and the data necessary for effective operation can be obtained from power utilities and user interactions.
 
-Relevance (How is the application relevant?) dagdag pa tayo ng unique features 
+Relevance (How is the application relevant?) 
 Benefits
 Users can prepare for outages by stocking up on essentials, charging devices, and planning alternative arrangements. Businesses can minimize losses by being aware of outages and taking proactive measures to maintain operations or recover quickly.
 
@@ -40,3 +40,4 @@ As a user, I should be able to view the power outage locations on a map, using l
 As a user, I should be able to ask queries for the status of the electricity.
 As a user, I should be able to contact the nearest emergency hotline within my vicinity for assistance.
 As a user, I should be able to manage my account.
+As a user, I should be able to identify the type of outage when I the alert notifies me.
