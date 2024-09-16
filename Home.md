@@ -34,7 +34,7 @@ The project planning will take 2 weeks. The estimated time for  project developm
 
 ## Features
 Features – Listed in user story format
-As a user, I should be able to receive real-time notification for power outages in my area, such as power onset, duration, and restoration.
+As a user, I should be able to receive notification for power outages in my area, such as power onset, duration, and restoration.
 As a user, I may be able to view the power outage located in other areas.
 As a user, I should be able to view the power outage locations on a map, using legends to identify different outage statuses 
 As a user, I should be able to ask queries for the status of the electricity.
