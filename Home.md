@@ -13,7 +13,7 @@ SDG 11.5 (REDUCE THE ADVERSE EFFECTS OF NATURAL DISASTERS)
 - We chose this SDG because it improves disaster resilience as the power outage notification system informs residences about incoming disruptions in their area.
 
 ## Target Users and Scope
-Residential Customers and Business Owners in Baguio City.
+Residential Customers of BENECO and Business Owners in Baguio City.
 
 ## SMART Goals
 Specific Goal (What is the specific goal/problem that the application will solve?)
@@ -30,14 +30,14 @@ Benefits
 Users can prepare for outages by stocking up on essentials, charging devices, and planning alternative arrangements. Businesses can minimize losses by being aware of outages and taking proactive measures to maintain operations or recover quickly.
 
 Timeframe (How will your timeframe look like?)
-The project planning will take 2 weeks. The estimated time for  project development will take  2-3 months. Overall, this project will be finished by the end of October.
+The project planning will take 2 weeks. The estimated time for project development will take 2-3 months. Overall, this project will be finished by the end of October.
 
 ## Features
 Features – Listed in user story format
-As a user, I should be able to receive notification for power outages in my area, such as power onset, duration, and restoration.
-As a user, I may be able to view the power outage located in other areas.
-As a user, I should be able to view the power outage locations on a map, using legends to identify different outage statuses 
-As a user, I should be able to ask queries for the status of the electricity.
-As a user, I should be able to contact the nearest emergency hotline within my vicinity for assistance.
-As a user, I should be able to manage my account.
-As a user, I should be able to identify the type of outage when the alert notifies me.
+As a user, I should be able to receive notifications of power outages.
+As a user, I should be able to view detailed information about outages.
+As a user, I should be able to customize my notification preferences.
+As a user, I should be able to report an outage directly from the app.
+As a user, I should be able to quickly access important emergency contact information for local authorities and utility companies.
+As a user, I should be able to find answers to common questions about power outages, safety tips, and app features.
+As a user, I should be able to edit my profile account to update my personal information.
