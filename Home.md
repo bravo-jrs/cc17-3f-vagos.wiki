@@ -2,15 +2,15 @@
 
 # ALERTIFY-Project Ideation
 
-## Target SDG
+## SDG
 SDG 11 (Make cities and human settlements inclusive, safe, resilient and sustainable)
 
-###Target SDG
+## Target SDG
 SDG 11.5 
 
 “By 2030, significantly reduce the number of deaths and the number of people affected and substantially decrease the direct economic losses relative to global gross domestic product caused by disasters, including water-related disasters, with a focus on protecting the poor and people in vulnerable situations.”
 
-###Target Indicator
+## Target Indicator
 SDG 11.5.3
 
 "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters"
